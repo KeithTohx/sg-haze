@@ -33,7 +33,7 @@ const IGNORE_FOR_CENTRE = ['SOUTHERN ISLANDS', 'WESTERN ISLANDS', 'NORTH-EASTERN
 // +x moves right, +y moves down.
 const nudge = {
   'NORTH':      { x: 2,  y: -12 },   // up, away from the centre of the island
-  'EAST':       { x: 3,  y: -2  },   // right and down, towards Changi
+  'EAST':       { x: 2,  y: -2  },   // right and down, towards Changi
   'WEST':       { x: -1, y: -4.5  },   // left, out into Jurong
   'CENTRAL':    { x: -2,  y: -9 },   // up, so it doesn't sit on South
   'SOUTH':      { x: 3.5,  y: 6  },   // down, towards the southern coast
@@ -382,11 +382,11 @@ function getPSIValue() {
     var psi_west = psi_values.data.items[0].readings.psi_twenty_four_hourly.west
     var psi_central = psi_values.data.items[0].readings.psi_twenty_four_hourly.central
 
-    addData('NORTH', psi_north, getPSIColour(psi_north), 'h4');
-    addData('SOUTH', psi_south, getPSIColour(psi_south), 'h4');
-    addData('EAST', psi_east, getPSIColour(psi_east), 'h4');
-    addData('WEST', psi_west, getPSIColour(psi_west), 'h4');
-    addData('CENTRAL', psi_central, getPSIColour(psi_central), 'h4');
+    addData('NORTH', psi_north, getPSIColour(psi_north), 'h3');
+    addData('SOUTH', psi_south, getPSIColour(psi_south), 'h3');
+    addData('EAST', psi_east, getPSIColour(psi_east), 'h3');
+    addData('WEST', psi_west, getPSIColour(psi_west), 'h3');
+    addData('CENTRAL', psi_central, getPSIColour(psi_central), 'h3');
 
     addData('NORTH', '('+ getPSIDescriptor(psi_north) +')', getPSIColour(psi_north), 'p');
     addData('SOUTH', '('+ getPSIDescriptor(psi_south) +')', getPSIColour(psi_south), 'p');
@@ -422,11 +422,11 @@ function getPM25Value() {
     var pm25_west = pm25_values.data.items[0].readings.pm25_one_hourly.west
     var pm25_central = pm25_values.data.items[0].readings.pm25_one_hourly.central
 
-    addData('NORTH', pm25_north, getPM25Colour(pm25_north), 'h4');
-    addData('SOUTH', pm25_south, getPM25Colour(pm25_south), 'h4');
-    addData('EAST', pm25_east, getPM25Colour(pm25_east), 'h4');
-    addData('WEST', pm25_west, getPM25Colour(pm25_west), 'h4');
-    addData('CENTRAL', pm25_central, getPM25Colour(pm25_central), 'h4');
+    addData('NORTH', pm25_north, getPM25Colour(pm25_north), 'h3');
+    addData('SOUTH', pm25_south, getPM25Colour(pm25_south), 'h3');
+    addData('EAST', pm25_east, getPM25Colour(pm25_east), 'h3');
+    addData('WEST', pm25_west, getPM25Colour(pm25_west), 'h3');
+    addData('CENTRAL', pm25_central, getPM25Colour(pm25_central), 'h3');
 
     addData('NORTH', '('+ getPM25Descriptor(pm25_north) +')', getPM25Colour(pm25_north), 'p');
     addData('SOUTH', '('+ getPM25Descriptor(pm25_south) +')', getPM25Colour(pm25_south), 'p');
